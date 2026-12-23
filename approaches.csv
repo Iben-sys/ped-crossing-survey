@@ -1,0 +1,30 @@
+approach,year,venue,modalities,protocol_class,code_status,code_url,license
+SF-RNN,2019,BMVC,"I, C, P, B, S",B,official,https://github.com/aras62/SF-GRU,MIT
+SingleRNN,2020,IEEE IV,"B, S, C, Int",B,benchmark implementation (same authors),https://github.com/ykotseruba/PedestrianActionBenchmark,MIT
+FuSSI-Net,2020,Asilomar,"I, P",B,not found,,
+PCPA,2021,WACV,"C, B, P, S",B,official,https://github.com/ykotseruba/PedestrianActionBenchmark,MIT
+TrouSPI-Net,2021,IEEE FG,"P, B, S",B,not found,,
+Global PCPA,2022,IEEE T-IV,"C, Seg, B, P, S",B+,official,https://github.com/OSU-Haolin/Pedestrian_Crossing_Intention_Prediction,MIT
+Crossing or Not?,2022,IEEE T-ITS,"I, B, S, C",P,not found,,
+Pedestrian Graph+,2022,IEEE T-ITS,"P, I, Seg, S",B+,official,https://github.com/RodrigoGantier/Pedestrian_graph_plus,MIT
+MCIP,2022,ECCV Workshops,"I, Seg, P, B, S",P,not found,,
+CIPF,2023,CVPR Workshops,"P, B, S, C, Seg, V",P,not found,,
+PedFormer,2023,ICRA,"B, S, Seg",B+,not found,,
+PIT,2023,IEEE T-ITS,"I, B, P, S, V",B,not found,,
+PedAST-GCN,2024,IEEE T-ITS,"P, B, S",B,not found,,
+RAIDN,2024,IEEE T-ITS,"P, O, A",B+,link given in the paper but inactive,https://github.com/wrysmile99/RAIG,
+Faster-PCPNet,2024,IEEE T-TE,"P, B, S",B,link given in the paper but inactive,https://github.com/zjrcczu/Faster-PCPNet,
+PedCMT,2024,IEEE T-ITS,"B, S",B+,official,https://github.com/xbchen82/PedCMT,none declared
+PPCIatt,2024,IEEE IV,"P, B, S",B,official,https://github.com/afnan29alofi/Pedestrian-Intent-Prediction,MIT
+Gated-S2R-PCP,2025,IEEE T-ITS,"B, I",B+,repository without code (README only),https://github.com/JWFanggit/Gated-S2R-PCP,none declared
+GTransPDM,2025,IEEE SPL,"P, B, S",B,not found,,
+PTINet,2025,Transportation Research Part C,"B, V, OF, A",P,official,https://github.com/munirfarzeen/PTINet,none declared
+PedVLM,2025,IEEE OJ-ITS,"I, OF, Txt",P,official,https://github.com/munirfarzeen/Ped_VLM.,none declared
+VLFM,2025,IEEE IV,"V, S, Txt",P,not found,,
+Obstruction-CityWalk,2025,Eng. Appl. of AI,"B, P, C, Seg",P,not found,,
+UTENet,2025,IEEE T-IM,"B, S",B+,not found,,
+TrajFusionNet,2026,CMES,"B, S, V",B,official,https://github.com/fglandry/TrajFusionNet,none declared
+ODM,2026,IEEE T-ITS,"B, S",P,not found,,
+CSE,2026,Scientific Reports,"P, B, A",P,announced in the paper (upon acceptance) but not found,,
+ADAPT,2026,arXiv preprint,"I, D, Seg, B, P, S",B+,official,https://github.com/imamahasane/ADAPT,MIT
+TrajFusionNet+,2026,arXiv preprint,"B, S, V, SG",B,official,https://github.com/fglandry/TrajFusionNetPlus,none declared
